@@ -22,7 +22,7 @@ class validForm {
             alert("Formulário de cadastro enviado!");
 
             // Execução do submit do formulario
-            this.formulario.submit();
+            this.form.submit();
         }
     }
 
@@ -31,6 +31,9 @@ class validForm {
         
         const fieldPassword = this.form.querySelector('.senha');
         const fieldRepeatPassword = this.form.querySelector('.repetir-senha');
+
+        if (!fieldPassword || !fieldRepeatPassword) return false;
+        if (!fieldPassword.value && !fieldRepeatPassword.value) return true;
 
         if(fieldPassword.value !== fieldRepeatPassword.value ) {
             this.createError(fieldPassword,`Campos "Senha" e "Confirme sua senha" precisam ser iguais.`);
@@ -66,6 +69,7 @@ class validForm {
 
                 // Identificando o error a flag será false, impossibilitando que o formulario seja enviado com error
                 flag = false;
+                continue;
             }
 
             // Verificando o campo CPF
