@@ -1,0 +1,19 @@
+.main-bg {
+    background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0) 60%, rgba(255, 255, 255, 0.90) 100%),
+        url('../img/subtle-prism.svg');
+    background-position: center center;
+    background-size: cover;
+    color: var(--secundary-color);
+}
+
+.font-bg {
+    color: var(--secundary-color);
+    background-color: var(--primary-color);
+}
+
+.main-content {
+    max-width: 120rem;
+    margin: 0 auto;
+    padding: 8rem var(--gap);
+}
+

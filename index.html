@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário modelo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/elements.css">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/class.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="main-bg">
+    <section id="formulario" class="main-bg">
+        <div class="terapia-content main-content">
+            <div class="menu-spacing"></div>
+            <h2 class="grid-main-heading">Formulário de cadastro</h2>
+            <ul>
+                <li>Nenhum campo pode estar vazio</li>
+                <li>Usuário só poderá conter letras e/ou números</li>
+                <li>Usuário deverá ter entre 3 e 12 caracteres</li>
+                <li>Senha precisa ter entre 6 e 12 caracteres</li>
+            </ul>
+            <form action="/" method="POST" class="contact-form">
+                <fieldset class="form-grid">
+                    <legend>Cadastre-se</legend>
+
+                    <div class="form-group">
+                        <label for="first-name">Nome</label>
+                        <input type="text" name="first-name" id="first-name" class="nome validar">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="last-name">Sobrenome</label>
+                        <input type="text" name="last-name" id="last-name" class="sobrenome validar">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cpf">CPF</label>
+                        <input type="text" name="cpf" id="cpf" class="cpf validar">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="usuario">Usuário</label>
+                        <input type="text" name="usuario" id="usuario" class="usuario validar">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="senha">Senha</label>
+                        <input type="password" name="senha" id="senha" class="senha validar">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="repetir-senha">Confirme sua Senha</label>
+                        <input type="password" name="repetir-senha" id="repetir-senha" class="repetir-senha validar">
+                    </div>
+
+                    <div class="form-group full-width">
+                        <button type="submit">Enviar</button>
+                    </div>
+                </fieldset>
+            </form>
+        </div>
+    </section>
+    <script src="assets/js/formulario.js"></script>
+    <script src="assets/js/validaCPF.js"></script>
+</body>
+
+</html>
